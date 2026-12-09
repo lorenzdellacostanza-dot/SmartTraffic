@@ -28,3 +28,7 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### Visual Paradigm backup ###
+*.bak_*
+*.lck
