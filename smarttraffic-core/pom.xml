@@ -11,7 +11,7 @@
     <description>Iterazione 1 di SmartTraffic: UC14, UC1, UC5 e UC6 in Java puro.</description>
 
     <properties>
-        <maven.compiler.release>21</maven.compiler.release>
+        <maven.compiler.release>25</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <junit.version>5.11.4</junit.version>
     </properties>

@@ -15,7 +15,7 @@ Il [progetto Visual Paradigm](uml/SmartTraffic.vpp) raccoglie tre diagrammi dei 
 
 ## Avvio
 
-Dalla radice del repository, con JDK 21 e Maven 3.9 disponibili nel terminale, eseguire i test e avviare la console con i dati di esempio.
+Dalla radice del repository, con JDK 25 LTS e Maven 3.9 disponibili nel terminale, eseguire i test e avviare la console con i dati di esempio.
 
 ```sh
 cd smarttraffic-core
@@ -36,7 +36,7 @@ Usare le quattro voci di menu in ordine senza chiudere la console. **Invio** acc
 
 ## Verifica dell’iterazione
 
-Il 16 dicembre 2026 con JDK 21.0.9 e Maven 3.9.9 sono passati tutti i 31 test JUnit, senza errori o test saltati. La demo è stata eseguita sia offline sia con il server OSM locale. La verifica con il server reale è separata dai test automatici, che simulano il servizio HTTP.
+Il 16 dicembre 2026 con Eclipse Temurin 25.0.5 LTS e Maven 3.9.9 sono passati tutti i 31 test JUnit, senza errori o test saltati. La demo è stata eseguita sia offline sia con il server OSM locale. La verifica con il server reale è separata dai test automatici, che simulano il servizio HTTP.
 
 | Richiesta GET al server locale | Risposta osservata |
 | --- | --- |

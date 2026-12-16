@@ -4,7 +4,7 @@ Codice dell'iterazione 1 in Java puro: i casi d'uso UC14, UC1, UC5 e UC6.
 
 ## Cosa serve
 
-- JDK 21
+- JDK 25 LTS
 - Maven 3.9, oppure IntelliJ IDEA, che lo include
 - Per le strade vere: il server OpenStreetMap in locale con l'area di Camerino, installato con la guida del corso (risponde su `http://localhost:3000`)
 
@@ -17,7 +17,7 @@ Codice dell'iterazione 1 in Java puro: i casi d'uso UC14, UC1, UC5 e UC6.
 | Avviare la console con i dati di esempio, senza OSM | `mvn compile exec:java -Dexec.args="--offline"` |
 | Usare un altro indirizzo per OSM | `mvn compile exec:java -Dexec.args="--osm=http://localhost:3000"` |
 
-In IntelliJ apri la cartella `smarttraffic-core` come progetto Maven ed esegui la classe `SmartTrafficConsole`. Per la modalità senza OSM scrivi `--offline` in *Program arguments*.
+Da terminale verifica con `mvn -version` che Maven usi Java 25. In IntelliJ apri la cartella `smarttraffic-core` come progetto Maven, seleziona JDK 25 come *Project SDK* ed esegui la classe `SmartTrafficConsole`. Per la modalità senza OSM scrivi `--offline` in *Program arguments*.
 
 La console usa un cittadino di prova, Mario Rossi, perché il login arriva nell'iterazione 4. La mappa vera arriverà con la pagina web: per ora la console mostra i tratti come elenco, con il primo e l'ultimo punto del percorso.
 
