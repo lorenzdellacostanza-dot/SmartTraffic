@@ -1,15 +1,26 @@
 # UC1 · Consultare lo stato dei tratti sulla mappa
 
-- **Attore principale** — Visitatore
-- **Altri attori** — Cittadino e operatore della viabilità seguono lo stesso flusso.
-- **Sistema esterno** — OpenStreetMap (OSM)
-- **Obiettivo** — Individuare i tratti registrati in una zona e conoscerne lo stato.
+## ID
+
+UC1
+
+## Breve descrizione
+
+Il visitatore indica una zona, vede sulla mappa i tratti registrati colorati in base allo stato e ne seleziona uno per conoscerne nome e stato.
+
+## Attori primari
+
+Visitatore. Cittadino e Operatore seguono gli stessi passi del Visitatore.
+
+## Attori secondari
+
+Sistema OSM (OpenStreetMap)
 
 ## Precondizioni
 
 La consultazione è pubblica. L’elenco può essere vuoto. Per vedere un tratto nella demo, l’operatore deve averlo registrato con [UC14](UC14.md) nella stessa sessione.
 
-## Flusso principale
+## Sequenza degli eventi principale
 
 1. Il visitatore sceglie **2 · Mappa della viabilità** e indica una zona, oppure accetta il centro di Camerino con Invio.
 2. SmartTraffic richiede la cartografia e associa le strade ai tratti registrati tramite l’ID OSM.
@@ -17,7 +28,11 @@ La consultazione è pubblica. L’elenco può essere vuoto. Per vedere un tratto
 4. Il visitatore seleziona un tratto mediante il suo ID locale.
 5. Il sistema visualizza nome e stato del tratto e torna al menu.
 
-## Alternative ed errori
+## Postcondizioni
+
+Il visitatore conosce lo stato del tratto selezionato. La consultazione lascia invariati i dati operativi.
+
+## Sequenze degli eventi alternative
 
 | Passo | Condizione | Risposta del sistema |
 | --- | --- | --- |
@@ -27,10 +42,6 @@ La consultazione è pubblica. L’elenco può essere vuoto. Per vedere un tratto
 | 3a | Nessun tratto da mostrare | Informa il visitatore e termina la consultazione. |
 | 4a | Il visitatore preme Invio senza indicare un ID | Torna al menu. |
 | 4b | L’ID è errato o inesistente | Mostra un errore senza modificare i dati. |
-
-## Risultato
-
-Il visitatore conosce lo stato del tratto selezionato. La consultazione lascia invariati i dati operativi.
 
 **Esempio verificato** — Per il tratto `1`, Via Adelaide Lucaferri, la console mostra lo stato `REGOLARE` e un percorso di 12 punti, da `(43.135214, 13.070190)` a `(43.134647, 13.069225)` nella copia locale di OSM.
 
