@@ -34,3 +34,7 @@ bin/
 *.lck
 .lock
 .vpprefdata/
+
+### IntelliJ project files ###
+.idea/
+*.iml
